@@ -786,10 +786,15 @@ box-shadow: none;
   border-radius: 6px; }
   .calendar-not-today:selected {
     font-weight: bold;
-    background-color: rgba(255, 0, 0, 0.3); }
+    color: #8ab4f8;
+    background-color: transparent;
+    background-image: url("common-assets/misc/calendar-selected.svg");
+    background-size: contain; }
     .calendar-not-today:selected:hover {
       font-weight: bold;
-      color: #e1e1e1; }
+      color: #ffffff;
+      background-color: rgba(30, 79, 145, 0.90);
+      background-image: none; }
 
 .calendar-other-month-day {
   color: rgba(192, 192, 192, 0.85);
