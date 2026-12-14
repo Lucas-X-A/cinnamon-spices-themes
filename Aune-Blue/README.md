@@ -10,7 +10,7 @@ Aune-Blue is a variant of the [Aune](https://cinnamon-spices.linuxmint.com/theme
 - Blue background and accent color palette replacing Aune's warm/brown tones.
 - Partially transparent elements with rounded corners and a 3px gap between the panel and menus.
 - Compact menu layout with subtle text brightening on hover.
-- Supports the Cinnamon legacy menu, Cinnamenu, the Cinnamon 6.6+ menu, grouped window list scrolling, and the Cinnamon / Linux Mint 27+ lockscreen (`.screen-shield`).
+- Supports the Cinnamon legacy menu, Cinnamenu, the Cinnamon 6.6+ menu, grouped window list scrolling, the hover-click accessibility dialog, and the Cinnamon / Linux Mint 27+ lockscreen (`.screen-shield`).
 
 ## Installation
 
@@ -20,15 +20,15 @@ For manual installation, copy the `Aune-Blue` directory from `files/` into `~/.t
 
 ## Credits & License
 
-Based on **Aune** (v1.7) by [mahtiankka](https://github.com/mahtiankka).
+Based on **Aune** (v1.8) by [mahtiankka](https://github.com/mahtiankka).
 Licensed under **GPLv3**.
 
 ## Changelog
 
 ### 1.0
-- Initial release based on Aune v1.7.
+- Initial release based on Aune v1.8.
 - Replaced warm/gold accents and brown surfaces with a dark neutral and blue palette (`#1e4f91` / `#5d91d8`) across `cinnamon.css` and Cinnamon SVG assets.
 - Styled system, polkit, audio, and session dialog buttons in dark blue, with pastel green confirmation buttons in authentication dialogs while preserving red destructive/shutdown controls.
 - Tightened popup menu padding/spacing, kept a 3px gap between the panel and popup menus, and set a `14em` minimum width for popup sliders.
-- Included Cinnamon lockscreen (`.screen-shield`) and grouped window list scrollbox styles adapted to the blue palette.
+- Included Cinnamon lockscreen (`.screen-shield`), hover-click accessibility dialog (`.hover-click-dialog`), and grouped window list scrollbox styles adapted to the blue palette.
 - Removed non-Cinnamon-shell components (`gtk-3.0`, `gtk-4.0`, `xfwm4`, `metacity-1`, `libadwaita-1.5`, `libadwaita-1.7`).
